@@ -1,0 +1,7 @@
+{
+  "version": "0.2.8",
+  "releasedAt": "2026-12-19",
+  "downloadUrl": "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/datatender-v0.2.8/DataTender_Setup_v0.2.8.exe",
+  "sha256": "0b83370f8d765f861926e7c9a8665b9d09893eee2d948db6f8c2738d750fa7fa",
+  "releaseNotes": "- Bổ sung tính năng cập nhật trực tuyến từ GitHub (`CentralApp-releases`): tự kiểm tra nền mỗi 24 giờ, tải bộ cài có thanh tiến độ, xác thực SHA-256, tự đóng ứng dụng, cài đặt im lặng và tự mở lại bản mới (giữ nguyên dữ liệu đã lưu).\n- Thêm nút icon Cập nhật trên thanh tiêu đề (bật chấm cam khi có phiên bản mới) và hiển thị số phiên bản ở thanh chân trang.\n- Khắc phục lớp nền mờ hộp thoại bị tiêu đề bảng nổi đè lên trên."
+}
