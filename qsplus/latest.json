@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261219.2",
-    "releasedAt":  "2026-12-19",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261219.2/QsPlus-2.0.261219.2-Setup.exe",
-    "sha256":  "c26026832ff5c3d3c66f0d93b9bf24d37c513f6346131f9656262c5105cca8a3",
-    "releaseNotes":  "QsPlus 2.0: them tu dong bao ban moi va cap nhat bang mot nut (QSUPDATE).\nBan nhap de thu tai ve; chua cong bo."
+    "version": "2.0.261219.2",
+    "releasedAt": "2026-12-19",
+    "downloadUrl": "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261219.2/QsPlus-2.0.261219.2-Setup.exe",
+    "sha256": "c26026832ff5c3d3c66f0d93b9bf24d37c513f6346131f9656262c5105cca8a3",
+    "releaseNotes": "QsPlus 2.0: tu dong bao ban moi va cap nhat bang mot nut (QSUPDATE)."
 }
