@@ -1,0 +1,7 @@
+{
+    "version":  "1.0.2",
+    "releasedAt":  "2026-12-18",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v1.0.2/DataBIM5D-Setup-1.0.2.exe",
+    "sha256":  "b50e12b07eaa0e52b5f0355e6a06e3cfc591ea11fd8aa58201ab7a9075c8376c",
+    "releaseNotes":  "- Mới: nút **Tổng Hợp Thép Ø** (nút lớn đầu nhóm *Ngân Sách 5D*, thay nút \"Tổng Hợp 5D\"). Chuyển sheet THKL sang bảng TONG HOP theo đường kính Ø6..Ø40 và nhóm tầng. Công thức sống truy ngược về các sheet chi tiết, có dòng CHECK vs THKL để đối chiếu.\n- Hộp thoại cấu hình: nhóm tầng chung hoặc riêng từng đầu mục, tách mục con (cầu thang), gộp Chân kê, gán Ø cho dòng nhập cứng, lưu preset, xem trước trực tiếp. Xuất được 3 kiểu: công thức sống, giá trị tĩnh, file .xlsx mới.\n- Ghi đè an toàn: giữ tên định nghĩa và liên kết tới sheet. Không cho ghi lên THKL hay sheet chi tiết mà bảng đang đọc. Sheet `_TANG` chi tiết theo tầng được tạo khi công thức quá dài.\n- Tô màu liên kết coi sheet TONG HOP là sheet nguồn giống THKL.\n"
+}
