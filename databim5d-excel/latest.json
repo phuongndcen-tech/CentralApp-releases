@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.3",
-    "releasedAt":  "2026-12-19",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.3/DataBIM5D-Setup-1.0.3.exe",
-    "sha256":  "a77473d3347ab67f80b5ec834a13a9da88d92d7fab84c00345c8d776d217bea5",
-    "releaseNotes":  "- Giao diện: Nâng cấp bộ điều khiển **Fluent Control Kit** bo góc mềm (`TextBox`, `ComboBox`, `CheckBox`, `Slider`, thanh cuộn mảnh) cho toàn bộ Add-in.\n- Xem trước: Cải tiến **ReviewWindow** thành bảng Diff 1 khung liền mạch có bộ lọc trạng thái (*Mới / Sửa / Khóa*) và ô tìm nhanh mã công tác.\n- Thép \u0026 AI: Đồng bộ **SteelSummaryDialog** và **ItemFloorGroupsDialog** theo chuẩn *Elevated Fluent Glass*; bổ sung trạng thái **MCP Live** thật, gợi ý nhập liệu và badge `Δ% vs P50` trên **Trợ lý AI**.\n- Cập nhật: Chuyển nguồn phát hành chuẩn sang **CentralApp-releases** (`databim5d-excel/latest.json`) và tự động chuyển tiếp các liên kết cài đặt cũ.\n"
+    "version":  "1.0.4",
+    "releasedAt":  "2026-12-20",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.4/DataBIM5D-Setup-1.0.4.exe",
+    "sha256":  "b6eea0d1f14bd95a50a75bff6ab694f375b07cc37d46b6369aa30d53bdd669d7",
+    "releaseNotes":  "- Nạp BOQ và THKL trong một cửa sổ. Tự động xem trước, kiểm tra công thức và hiển thị vị trí sheet trước khi ghi.\n- Dùng chung THKL dù nạp BOQ hay THKL trước. Cập nhật riêng theo bảng và Bill đã chọn.\n- Cảnh báo ô lỗi, kiểm tra thay đổi và sao lưu trước khi ghi. Ẩn sheet chi tiết và lọc nguồn cho THKL Thép.\n- Để liên kết dữ liệu, mở DataBIM-5D có hỗ trợ đồng bộ Excel và lưu dự án."
 }
