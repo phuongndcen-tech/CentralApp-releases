@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.1",
-    "releasedAt":  "2026-12-19",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.1/DataBIM_5D_Setup_v3.1.1.exe",
-    "sha256":  "dd9c72090247cfbf07ebf91b1ef91106b312106fcf2514bc3c24906129db95c8",
-    "releaseNotes":  "### DataBIM 5D v3.1.1\n\n- **Cập nhật online tự động (`CentralApp-releases`)**: Nút Cập nhật trên thanh tiêu đề tự động hiện chấm cam khi có phiên bản mới; hỗ trợ tải kèm xác thực SHA-256, tự động lưu dự án đang mở trước khi đóng ứng dụng, cài im lặng và tự mở lại DataBIM 5D.\n- **Tinh gọn thanh tiêu đề**: Đổi menu dropdown cũ thành nút Cập nhật trực tiếp, bỏ hai mục cũ (`Tiện ích Excel .xlam` và `CAD / Revit`).\n- **Tinh gọn bộ cài**: Bỏ hoàn toàn tiện ích Excel `.xlam` khỏi bộ cài (đã tích hợp trong DataBIM5D-Excel); ẩn 3 tùy chọn CLI Trợ lý DataBIM AI khỏi màn hình tác vụ và chuyển sang tự động cài ngầm ở nền (đã cài thì tự bỏ qua)."
+    "version":  "3.1.2",
+    "releasedAt":  "2026-12-21",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.2/DataBIM_5D_Setup_v3.1.2.exe",
+    "sha256":  "d42061aa81db360b67173ad2f3a88c815bb32ee17db72eb31bfee50f43b111a0",
+    "releaseNotes":  "- Hỗ trợ Excel Sync v2 để nạp riêng THKL hoặc chọn từng Bill BOQ trong Excel.\n- Với dự án cũ, mở dự án, chờ tải xong rồi nhấn Ctrl+S để lưu dữ liệu liên kết.\n- Giữ các sheet phụ thuộc của Bill và báo vị trí công thức lỗi để kiểm tra trước khi nạp."
 }
