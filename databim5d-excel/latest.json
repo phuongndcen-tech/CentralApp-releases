@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.5",
+    "version":  "1.0.6",
     "releasedAt":  "2026-12-21",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.5/DataBIM5D-Setup-1.0.5.exe",
-    "sha256":  "d3b85fbb067023a5e075f41d7fac563da6c744b1eccb1384acfcae54e6444ac4",
-    "releaseNotes":  "- Cập nhật giao diện THKL Thép. Xem theo đường kính hoặc đầu mục, chọn tổng đầu mục, khoảng tầng hoặc từng tầng.\n- Chọn tạo thêm THKL_TẦNG khi cần. Chỉ hiện đầu mục đã chọn trên bảng chính, quản lý các mục còn lại trong Cài đặt.\n- Xác nhận vùng chưa rõ tầng, duyệt tầng điển hình và kiểm tra khối lượng trước khi xuất.\n- Giữ luồng nạp BOQ, THKL và cập nhật với xem trước trong cùng cửa sổ."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.6/DataBIM5D-Setup-1.0.6.exe",
+    "sha256":  "3895331a59cffd0254b8cee75d65d1b73105b4660cb1ecb2cf9111b260078d59",
+    "releaseNotes":  "- Nạp THKL và BOQ với DataBIM 5D 3.1.2. Mở dự án cũ, chờ tải xong rồi nhấn Ctrl+S trước khi liên kết.\n- Hiển thị hướng dẫn khi phiên bản DataBIM chưa hỗ trợ đồng bộ, mất kết nối hoặc phản hồi quá chậm.\n"
 }
