@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.2",
+    "version":  "3.1.3",
     "releasedAt":  "2026-12-21",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.2/DataBIM_5D_Setup_v3.1.2.exe",
-    "sha256":  "d42061aa81db360b67173ad2f3a88c815bb32ee17db72eb31bfee50f43b111a0",
-    "releaseNotes":  "- Hỗ trợ Excel Sync v2 để nạp riêng THKL hoặc chọn từng Bill BOQ trong Excel.\n- Với dự án cũ, mở dự án, chờ tải xong rồi nhấn Ctrl+S để lưu dữ liệu liên kết.\n- Giữ các sheet phụ thuộc của Bill và báo vị trí công thức lỗi để kiểm tra trước khi nạp."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.3/DataBIM_5D_Setup_v3.1.3.exe",
+    "sha256":  "6261b9ac3900850eb47b3feb0350156f41411110c0655052614085ff16f129a8",
+    "releaseNotes":  "Sửa lỗi ứng dụng đóng khi cập nhật trên Windows. Nếu bộ cài báo lỗi, DataBIM 5D sẽ thử mở lại ứng dụng và ghi nhật ký vào updates/update.log.\r\n\r\nNếu bản cũ đóng mà chưa cài được 3.1.3, hãy tải và chạy bộ cài bên dưới. Cơ chế phục hồi mới áp dụng cho các lần cập nhật từ 3.1.3 trở đi."
 }
