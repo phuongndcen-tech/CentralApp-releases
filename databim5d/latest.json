@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.3",
-    "releasedAt":  "2026-12-21",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.3/DataBIM_5D_Setup_v3.1.3.exe",
-    "sha256":  "6261b9ac3900850eb47b3feb0350156f41411110c0655052614085ff16f129a8",
-    "releaseNotes":  "Sửa lỗi ứng dụng đóng khi cập nhật trên Windows. Nếu bộ cài báo lỗi, DataBIM 5D sẽ thử mở lại ứng dụng và ghi nhật ký vào updates/update.log.\r\n\r\nNếu bản cũ đóng mà chưa cài được 3.1.3, hãy tải và chạy bộ cài bên dưới. Cơ chế phục hồi mới áp dụng cho các lần cập nhật từ 3.1.3 trở đi."
+    "version":  "3.1.4",
+    "releasedAt":  "2026-12-22",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.4/DataBIM_5D_Setup_v3.1.4.exe",
+    "sha256":  "060a7c49096b0aed8cb8350c27ace39cadc3dd19ce35f4641fc7304e3649aded",
+    "releaseNotes":  "Khi cập nhật, DataBIM 5D mở bộ cài dạng Wizard đúng thư mục và đúng chế độ cài hiện tại (cho mọi người dùng hoặc chỉ tài khoản này). Bấm Install để cài, rồi mở bản mới ở trang cuối của bộ cài.\n\nNếu bạn hủy cài, từ chối quyền quản trị hoặc bộ cài báo lỗi, DataBIM 5D tự mở lại bản cũ. Nhật ký nằm trong updates/update.log.\n\n- Bỏ nút Mở trang tải trong hộp thoại cập nhật.\n- Ứng dụng đóng nhanh hơn khi chuyển sang bộ cài.\n\nCác cải tiến trên áp dụng cho các lần cập nhật từ 3.1.4 trở đi. Lần cập nhật từ 3.1.3 lên 3.1.4 vẫn dùng cách cài tự động của bản 3.1.3."
 }
