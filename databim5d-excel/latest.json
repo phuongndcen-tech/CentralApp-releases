@@ -1,7 +1,35 @@
 {
-    "version":  "1.0.6",
-    "releasedAt":  "2026-12-21",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.6/DataBIM5D-Setup-1.0.6.exe",
-    "sha256":  "3895331a59cffd0254b8cee75d65d1b73105b4660cb1ecb2cf9111b260078d59",
-    "releaseNotes":  "- Nạp THKL và BOQ với DataBIM 5D 3.1.2. Mở dự án cũ, chờ tải xong rồi nhấn Ctrl+S trước khi liên kết.\n- Hiển thị hướng dẫn khi phiên bản DataBIM chưa hỗ trợ đồng bộ, mất kết nối hoặc phản hồi quá chậm.\n"
+    "version":  "1.0.7",
+    "releasedAt":  "2026-12-22",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.7/DataBIM5D-Setup-1.0.7.exe",
+    "sha256":  "95d00251d9ae697d460a18a174b1541672d2c0a5491d8bca03afc412c6365366",
+    "releaseNotes":  {
+                         "value":  "- Giữ khối lượng nhập tay theo từng hạng mục và tầng khi cập nhật một phần THKL.\n- Kiểm tra phân cấp THKL trước và sau khi ghi vào Excel. Nếu phát hiện sai lệch, người dùng có thể xác nhận sửa phân cấp.\n- Kiểm tra dữ liệu nguồn khi xem trước THKL liên kết.\r\n",
+                         "PSPath":  "D:\\00.Project\\14.DataBIM5D-Excel\\artifacts\\notes107.md",
+                         "PSParentPath":  "D:\\00.Project\\14.DataBIM5D-Excel\\artifacts",
+                         "PSChildName":  "notes107.md",
+                         "PSDrive":  {
+                                         "CurrentLocation":  "00.Project\\14.DataBIM5D-Excel",
+                                         "Name":  "D",
+                                         "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                         "Root":  "D:\\",
+                                         "Description":  "DATA",
+                                         "MaximumSize":  null,
+                                         "Credential":  "System.Management.Automation.PSCredential",
+                                         "DisplayRoot":  null
+                                     },
+                         "PSProvider":  {
+                                            "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                            "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                            "Name":  "FileSystem",
+                                            "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                            "ModuleName":  "Microsoft.PowerShell.Core",
+                                            "Module":  null,
+                                            "Description":  "",
+                                            "Capabilities":  52,
+                                            "Home":  "C:\\Users\\phuongnd",
+                                            "Drives":  "C D E T U X Y Z"
+                                        },
+                         "ReadCount":  1
+                     }
 }
