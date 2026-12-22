@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261221.2",
-    "releasedAt":  "2026-12-21",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261221.2/QsPlus-2.0.261221.2-Setup.exe",
-    "sha256":  "ce625da0acf275b7a362bea85479c55c74dcdaca57590b5ae418e15208e0c97d",
-    "releaseNotes":  "QsPlus 2.0 nâng cấp mẫu Excel 12 sheet và hỗ trợ workbook cũ. Xuất theo tầng hoặc vùng CAD, theo dõi nhãn thêm, sửa, xóa và khôi phục. Lệnh TKT tổng hợp cốt thép theo đường kính ngay trong CAD khi chưa mở Excel. Cải tiến biểu tượng, màu sắc và sửa lỗi mất kết nối Excel khi xác nhận xuất."
+    "version":  "2.0.261222",
+    "releasedAt":  "2026-12-22",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261222/QsPlus-2.0.261222-Setup.exe",
+    "sha256":  "5360361a0af73a527f8c0e74f1fb23068e02f366db9a5c71a7df4a3241dcce98",
+    "releaseNotes":  "## QsPlus 2.0\n\n- Preview thép sàn ẩn chữ nền trùng với nhãn thanh. Kéo đầu thanh trong AutoCAD để chỉnh riêng chiều dài L và cập nhật Preview.\n- Chọn nhiều thanh từ Preview, CAD hoặc bảng để đổi liên kết hai đầu (LK) cùng lúc.\n- Mở độc lập các bảng công cụ từ Ribbon và chọn vùng trước khi bóc thép.\n- Quản lý xuất Excel theo tầng từ nhiều bản vẽ DWG, đối soát lịch sử ghi và hỗ trợ cả mẫu workbook mới lẫn mẫu cũ.\n- Dùng TKT để tổng hợp thép theo đường kính ngay cả khi chưa mở Excel."
 }
