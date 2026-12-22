@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.5",
+    "version":  "3.2.0",
     "releasedAt":  "2026-12-22",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.1.5/DataBIM_5D_Setup_v3.1.5.exe",
-    "sha256":  "a3eb7c527f8d5bf2902b44f988ff9366a6c1d1693b6c4bdbb738ba557aa74367",
-    "releaseNotes":  "Bộ cài giữ đúng chế độ cài sẵn có trên máy. Máy đã cài cho mọi người dùng (trong Program Files) hay chỉ cho tài khoản này, khi chạy lại bộ cài hoặc cập nhật, DataBIM 5D được nâng cấp ngay trong thư mục cũ, không cài thêm bản thứ hai.\n\nCài mới mặc định chỉ cho tài khoản đang dùng và không cần quyền quản trị.\n\nKhi cập nhật trong ứng dụng, nếu bạn hủy cài, từ chối quyền quản trị hoặc bộ cài báo lỗi, DataBIM 5D tự mở lại bản cũ."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.2.0/DataBIM_5D_Setup_v3.2.0.exe",
+    "sha256":  "df68549d99288bfe579f0a8a015fc0a823ae15bd28e51f59ff837af0f99d8778",
+    "releaseNotes":  "Bản đồng bộ: chạy bộ cài này trên mọi máy, không cần gỡ bản cũ trước.\n\n- Máy đã cài cho mọi người dùng: cập nhật đúng bản đó (cần quyền quản trị). Nếu máy lỡ có thêm một bản cài riêng cho tài khoản, bộ cài tự gỡ bản thừa đó.\n- Máy chỉ cài cho tài khoản này: cập nhật tại chỗ, không cần quyền quản trị.\n- Máy chưa cài: mặc định cài cho tài khoản đang dùng, không cần quyền quản trị.\n\nDự án, license và cấu hình được giữ nguyên. Nếu bộ cài báo DataBIM 5D đang mở, hãy đóng ứng dụng rồi chạy lại."
 }
