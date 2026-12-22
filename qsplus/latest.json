@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261222",
+    "version":  "2.0.261222.2",
     "releasedAt":  "2026-12-22",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261222/QsPlus-2.0.261222-Setup.exe",
-    "sha256":  "5360361a0af73a527f8c0e74f1fb23068e02f366db9a5c71a7df4a3241dcce98",
-    "releaseNotes":  "## QsPlus 2.0\n\n- Preview thép sàn ẩn chữ nền trùng với nhãn thanh. Kéo đầu thanh trong AutoCAD để chỉnh riêng chiều dài L và cập nhật Preview.\n- Chọn nhiều thanh từ Preview, CAD hoặc bảng để đổi liên kết hai đầu (LK) cùng lúc.\n- Mở độc lập các bảng công cụ từ Ribbon và chọn vùng trước khi bóc thép.\n- Quản lý xuất Excel theo tầng từ nhiều bản vẽ DWG, đối soát lịch sử ghi và hỗ trợ cả mẫu workbook mới lẫn mẫu cũ.\n- Dùng TKT để tổng hợp thép theo đường kính ngay cả khi chưa mở Excel."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261222.2/QsPlus-2.0.261222.2-Setup.exe",
+    "sha256":  "6a98d1391e7f8fc57edfd06f3f1f010c73db373c5bbb67fc140c42611ea52506",
+    "releaseNotes":  "- Palette chỉ còn ba thẻ Kết cấu, Hoàn thiện và Cốt thép.\n- Sửa dấu tiếng Việt trên Ribbon. Đổi cỡ chữ (CF) nằm trong menu Đếm số lượng nội dung chữ (XX), Đặt cửa (CC) nằm trong Vẽ polyline (EW).\n- Hạ nút Trợ lý AI xuống góc dưới bên phải bản vẽ. Nút vẫn hiện khi mở chat và cho phép bật, tắt bảng chat khi AutoCAD rảnh.\n- Giảm số lần đọc bản vẽ khi Palette và bảng chuyên môn cùng làm mới.\n- TKT hiển thị cảnh báo khi số liệu chi tiết và tổng hợp lệch nhau, ưu tiên số liệu chi tiết."
 }
