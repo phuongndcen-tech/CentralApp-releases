@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.10",
+    "version":  "1.0.11",
     "releasedAt":  "2026-12-23",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.10/DataBIM5D-Setup-1.0.10.exe",
-    "sha256":  "5d5a085442fa45e6079c9e2fa342d26ab8ec801ebd4dbea1202ad0550ed37564",
-    "releaseNotes":  "- Sửa lỗi bộ cài dừng với thông báo \"TaskDialogMsgBox: Invalid Buttons\" khi không cài được .NET 10 Desktop Runtime. Giờ bộ cài hiện nguyên nhân và cho chọn: thử tải lại, chọn file bộ cài có sẵn trên máy, hoặc hủy.\n- Đóng cửa sổ chọn file bộ cài thì quay lại hộp thoại lựa chọn, không dừng cài đặt.\n"
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.11/DataBIM5D-Setup-1.0.11.exe",
+    "sha256":  "9f42a38160177a6642cc82385978010b8470b39bb4ce668c3acbafe692459a5a",
+    "releaseNotes":  "- Bộ cài tự nhận diện Excel 32-bit hay 64-bit và tự tải đúng bản .NET 10 Desktop Runtime từ Microsoft khi máy chưa có. Bản trước dừng ở bước này với thông báo \"Unknown custom message name DownloadingLabel2\".\n- Bấm Yes khi Windows hỏi quyền quản trị để cài .NET 10. Máy đã có .NET 10 thì bộ cài bỏ qua bước tải.\n"
 }
