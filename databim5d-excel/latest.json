@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.7",
-    "releasedAt":  "2026-12-22",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.7/DataBIM5D-Setup-1.0.7.exe",
-    "sha256":  "95d00251d9ae697d460a18a174b1541672d2c0a5491d8bca03afc412c6365366",
-    "releaseNotes":  "- Giữ khối lượng nhập tay theo từng hạng mục và tầng khi cập nhật một phần THKL.\n- Kiểm tra phân cấp THKL trước và sau khi ghi vào Excel. Nếu phát hiện sai lệch, người dùng có thể xác nhận sửa phân cấp.\n- Kiểm tra dữ liệu nguồn khi xem trước THKL liên kết.\r\n"
+    "version":  "1.0.8",
+    "releasedAt":  "2026-12-23",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.8/DataBIM5D-Setup-1.0.8.exe",
+    "sha256":  "5b7909c22fab2ee96aa3fa81332bcc5f97a1f0924a0812712caf03027bbd90da",
+    "releaseNotes":  "- Nạp THKL và BOQ nhanh hơn: sheet mới được chép một lần từ gói của DataBIM-5D.\r\n- Sau khi kiểm tra, đặt tên và chọn vị trí cho từng sheet mới ngay trong cửa sổ Nạp, không phải kiểm tra lại. Sheet đã liên kết vẫn được nhận ra khi đổi tên hoặc kéo sang vị trí khác trong Excel.\r\n- Cập nhật THKL_5D tại chỗ theo từng hạng mục: hạng mục mới được chèn đúng vị trí trong nhóm, hạng mục đổi nhóm được chuyển. Hạng mục bị xóa thì xóa dòng nếu không còn công thức hay ô sửa tay nào dùng; nếu còn, dòng được giữ với số liệu bằng 0 và dấu \" [ĐÃ XÓA]\". Hạng mục có lại thì dòng được khôi phục.\r\n- Giữ ô sửa tay trong Excel. Khi DataBIM-5D cũng đổi công thức ô đó, chọn Giữ Excel hoặc Lấy mới trong tab Xung đột trước khi ghi.\r\n"
 }
