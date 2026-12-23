@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.9",
+    "version":  "1.0.10",
     "releasedAt":  "2026-12-23",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.9/DataBIM5D-Setup-1.0.9.exe",
-    "sha256":  "80bbee3f490de21e078a675be7fac6b2315d3c6a469d10ffc4b66b6cc9c7fbfd",
-    "releaseNotes":  "- Nút THKL Thép và Thống kê thép Ø hiện chấm đỏ khi bảng đã xuất không còn khớp dữ liệu thép trong workbook. Rê chuột vào nút để xem lý do hoặc tên sheet cần cập nhật. Chèn dòng hay dời dòng mà số liệu không đổi thì không báo.\n- Khi mở cửa sổ có dữ liệu mới, cửa sổ hiện thông báo và chọn sẵn các sheet cần cập nhật.\n- Dán thêm tầng bên dưới bảng thống kê Ø: lần cập nhật sau sẽ chuyển bảng xuống cuối sheet. Bảng cũ chỉ bị xóa sau khi bảng mới đã ghi và kiểm tra xong. Nếu sheet khác có công thức trỏ vào bảng Ø, hãy kiểm tra lại công thức đó sau khi bảng được chuyển.\n- Không còn ghi thêm bảng Ø thứ hai khi bảng cũ nằm trong dòng bị ẩn hoặc bị lọc; cửa sổ sẽ báo để bạn bỏ ẩn hoặc bỏ lọc trước.\n"
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.10/DataBIM5D-Setup-1.0.10.exe",
+    "sha256":  "5d5a085442fa45e6079c9e2fa342d26ab8ec801ebd4dbea1202ad0550ed37564",
+    "releaseNotes":  "- Sửa lỗi bộ cài dừng với thông báo \"TaskDialogMsgBox: Invalid Buttons\" khi không cài được .NET 10 Desktop Runtime. Giờ bộ cài hiện nguyên nhân và cho chọn: thử tải lại, chọn file bộ cài có sẵn trên máy, hoặc hủy.\n- Đóng cửa sổ chọn file bộ cài thì quay lại hộp thoại lựa chọn, không dừng cài đặt.\n"
 }
