@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261223",
+    "version":  "2.0.261223.2",
     "releasedAt":  "2026-12-23",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261223/QsPlus-2.0.261223-Setup.exe",
-    "sha256":  "49e57764b5c0da4fdf62316ee29921e98d52bfb3a358f5219fd65efef1afd66c",
-    "releaseNotes":  "- Xuất Excel (LP, CD, VC, VV): cửa sổ mới tự tìm workbook QsPlus, chia vùng và tầng, đối chiếu và xử lý dòng trùng trước khi ghi.\n- Thép sàn: hai khoảng phân bố chạm đầu nhau chỉ tính thanh ở ranh giới một lần (cột Q). Xuất lại bằng VV hoặc LP để cập nhật dòng cũ.\n- Thép sàn: sheet Cốt thép có bảng thống kê theo đường kính (DataBIM-5D) thì khối lượng mới nằm phía trên bảng. Bấm lại \"Thống kê thép Ø\" sau khi xuất.\n- Thép tăng cường: nút \"Giới hạn\" tự nhận dầm, cột, móng, lỗ mở, mép sàn và đề xuất cắt thanh.\n- Bảng Thép Sàn (LR) và tab Thép lỗ mở gọn hơn; chọn nhiều lỗ để đặt LM và Ø một lần.\n- Palette: nhóm Lệnh đo bóc và Tiện ích, thêm \"Cập nhật STT\" cho các nhãn chưa xuất.\n- Preview hiện đủ nét nền CAD, kéo và zoom mượt hơn.\n- Workbook mẫu có thêm ghi chú hướng dẫn trên các sheet."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261223.2/QsPlus-2.0.261223.2-Setup.exe",
+    "sha256":  "13296ac5a2054c424cf8b8619f2ee6b90a1f52e4074f764b87ede666b50ca7c0",
+    "releaseNotes":  "- Bảng Thép Sàn: thêm hoặc đổi layer vẫn giữ vùng đã quét. Mỗi dòng thép có nút gỡ bóc (hoàn tác bằng UNDO), chỉnh trên CAD và loại khỏi bảng.\n- Xuất Excel (LP, CD, VC, VV): cửa sổ mới tự tìm workbook QsPlus, chia vùng và tầng, đối chiếu và xử lý dòng trùng trước khi ghi.\n- Thép sàn: hai khoảng phân bố chạm đầu nhau chỉ tính thanh ở ranh giới một lần (cột Q). Xuất lại bằng VV hoặc LP để cập nhật dòng cũ.\n- Thép sàn: sheet Cốt thép có bảng thống kê theo đường kính (DataBIM-5D) thì khối lượng mới nằm phía trên bảng. Bấm lại \"Thống kê thép Ø\" sau khi xuất.\n- Thép tăng cường: nút \"Giới hạn\" tự nhận dầm, cột, móng, lỗ mở, mép sàn và đề xuất cắt thanh.\n- Bảng Thép Sàn (LR) và tab Thép lỗ mở gọn hơn; chọn nhiều lỗ để đặt LM và Ø một lần.\n- Palette: nhóm Lệnh đo bóc và Tiện ích, thêm \"Cập nhật STT\" cho các nhãn chưa xuất.\n- Preview hiện đủ nét nền CAD, kéo và zoom mượt hơn.\n- Workbook mẫu có thêm ghi chú hướng dẫn trên các sheet."
 }
