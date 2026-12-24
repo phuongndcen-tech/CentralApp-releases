@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261224.4",
-    "releasedAt":  "2026-12-24",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.4/QsPlus-2.0.261224.4-Setup.exe",
-    "sha256":  "9c8bd28203bfe44b4176844d0c59aaa806a11493c585ab75d0b07fc218122975",
-    "releaseNotes":  "- Sửa lỗi của bản 2.0.261224.3: đầu thanh nằm trong dầm, cột, vách rộng hơn 500 mm không được cắt về mép, nên L bị tính dài. Nay đầu nằm trong dầm, cột, vách, móng luôn cắt về mép trong, sâu bao nhiêu cũng vậy. Áp dụng cho Giới hạn ở Bảng Thép Sàn (LR) và công cụ AI.\n- Đầu thanh đã thò qua cấu kiện vẫn như trước: chỉ cắt khi cả đoạn bỏ đi (bề rộng cấu kiện cộng phần thò ra) không quá 500 mm.\n- Nhãn đã tạo từ bản trước không tự đổi. Nếu đã bóc thép sàn bằng 2.0.261224.3 trên bản vẽ có dầm, cột, vách rộng hơn 500 mm thì gỡ bóc, tạo lại rồi xuất lại Excel.\n- Người dùng Claude Desktop cần tải lại tệp skill qsplus-thep-san."
+    "version":  "2.0.261225",
+    "releasedAt":  "2026-12-25",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225/QsPlus-2.0.261225-Setup.exe",
+    "sha256":  "6f8f5a0cb1ee866d3ed50e81b435bef8eece6e85e35e38978f4792a56302bb9e",
+    "releaseNotes":  "- Bảng Thép Sàn (LR), tab Thép tăng cường: chỉ quét bản vẽ một lần khi chọn vùng hoặc bấm Đọc lại. Lọc, tích dòng, kéo đầu thanh và Giới hạn không đọc lại bản vẽ; Tạo thép và Gỡ bóc chỉ đọc lại nhãn và layer.\n- Bản vẽ thiết kế thay đổi sau khi quét thì bảng hiện dòng báo kèm nút Đọc lại, không tự quét lại.\n- Chỉnh trên CAD nay là nút bật tắt và không giữ lệnh AutoCAD: bấm vào ô Grip ở đầu thanh rồi chọn điểm mới, Esc để bỏ. Vẫn gõ được các lệnh khác khi nút đang bật.\n- Preview thép có nút Lk riêng để hiện liên kết hai đầu trên từng thanh (ví dụ Ne-Ho), bật tắt độc lập với Nhãn.\n- Hiện trên CAD nhẹ hơn: chọn một dòng không còn vẽ lại mọi thanh.\n- Thay đổi cần biết: khi Chỉnh trên CAD, chọn thanh trong bảng hoặc trên Preview, không còn bấm hay quét chọn thanh trực tiếp trên bản vẽ."
 }
