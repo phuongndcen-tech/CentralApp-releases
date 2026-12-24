@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261224.2",
+    "version":  "2.0.261224.3",
     "releasedAt":  "2026-12-24",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.2/QsPlus-2.0.261224.2-Setup.exe",
-    "sha256":  "54356567ab8fd12ff0a0927d00ee382edef1719c823279d475254195ced05bac",
-    "releaseNotes":  "- Bảng Thép Sàn (LR): sửa lỗi Lk sai ở hai đầu thanh. Mỗi đầu thanh được xét riêng: đầu nằm trong hoặc đúng mép dầm, cột, vách, móng ghi Ne; đầu dừng giữa sàn ghi Tu; đầu ở lỗ mở hoặc mép sàn ghi Ho.\n- Cấu kiện nhận theo hình dạng (đài móng, cột, dầm vẽ trên layer đánh số) nay cũng cho ra Lk; trước đây nhiều thanh loại này bị giữ mặc định Ne-Ne.\n- Dầm biên vẽ trùng mép sàn nay ghi Ne, không ghi Ho.\n- Nhận đúng hơn đài móng trên cọc và dầm có nét mép bị dầm khác cắt ngang.\n- Cảnh báo \"Kiểm tra cấu kiện\" chỉ còn hiện khi bản vẽ đọc chưa đủ hoặc vùng chọn không có cấu kiện nào.\n- Nhãn đã tạo từ bản trước không tự đổi: thanh nào sai Lk thì gỡ bóc rồi tạo lại, hoặc sửa bằng RQ."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.3/QsPlus-2.0.261224.3-Setup.exe",
+    "sha256":  "49f04c18bbc7f121e614437b7ecba495873e8a91ec1d9afa197cddf6c7d7ef8c",
+    "releaseNotes":  "- Công cụ AI (đọc ký hiệu, bóc thép sàn, kiểm Lk, vẽ thép theo tọa độ) nay nhận dầm, cột, vách, móng giống Bảng Thép Sàn (LR), nên chiều dài và Lk hai nơi khớp nhau. AI tự cắt đầu thanh theo các cấu kiện mà mục Giới hạn đề xuất.\n- Đổi cách cắt ở Giới hạn: dầm, cột, vách chỉ cắt đầu thanh khi cả đoạn bỏ đi (bề rộng cấu kiện cộng phần thò ra) không quá 500 mm; dài hơn thì giữ nguyên chiều dài.\n- Đầu thanh nằm trong đài, móng vẫn được cắt về mép.\n- So với bản trước, một số thanh sẽ dài hơn và Lk ở đầu được giữ nguyên có thể đổi từ Ne sang Tu.\n- Nhãn đã tạo từ bản trước không tự đổi: muốn cập nhật thì gỡ bóc rồi tạo lại.\n- Người dùng Claude Desktop cần tải lại tệp skill qsplus-thep-san."
 }
