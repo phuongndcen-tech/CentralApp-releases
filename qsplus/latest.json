@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261224.3",
+    "version":  "2.0.261224.4",
     "releasedAt":  "2026-12-24",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.3/QsPlus-2.0.261224.3-Setup.exe",
-    "sha256":  "49f04c18bbc7f121e614437b7ecba495873e8a91ec1d9afa197cddf6c7d7ef8c",
-    "releaseNotes":  "- Công cụ AI (đọc ký hiệu, bóc thép sàn, kiểm Lk, vẽ thép theo tọa độ) nay nhận dầm, cột, vách, móng giống Bảng Thép Sàn (LR), nên chiều dài và Lk hai nơi khớp nhau. AI tự cắt đầu thanh theo các cấu kiện mà mục Giới hạn đề xuất.\n- Đổi cách cắt ở Giới hạn: dầm, cột, vách chỉ cắt đầu thanh khi cả đoạn bỏ đi (bề rộng cấu kiện cộng phần thò ra) không quá 500 mm; dài hơn thì giữ nguyên chiều dài.\n- Đầu thanh nằm trong đài, móng vẫn được cắt về mép.\n- So với bản trước, một số thanh sẽ dài hơn và Lk ở đầu được giữ nguyên có thể đổi từ Ne sang Tu.\n- Nhãn đã tạo từ bản trước không tự đổi: muốn cập nhật thì gỡ bóc rồi tạo lại.\n- Người dùng Claude Desktop cần tải lại tệp skill qsplus-thep-san."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.4/QsPlus-2.0.261224.4-Setup.exe",
+    "sha256":  "9c8bd28203bfe44b4176844d0c59aaa806a11493c585ab75d0b07fc218122975",
+    "releaseNotes":  "- Sửa lỗi của bản 2.0.261224.3: đầu thanh nằm trong dầm, cột, vách rộng hơn 500 mm không được cắt về mép, nên L bị tính dài. Nay đầu nằm trong dầm, cột, vách, móng luôn cắt về mép trong, sâu bao nhiêu cũng vậy. Áp dụng cho Giới hạn ở Bảng Thép Sàn (LR) và công cụ AI.\n- Đầu thanh đã thò qua cấu kiện vẫn như trước: chỉ cắt khi cả đoạn bỏ đi (bề rộng cấu kiện cộng phần thò ra) không quá 500 mm.\n- Nhãn đã tạo từ bản trước không tự đổi. Nếu đã bóc thép sàn bằng 2.0.261224.3 trên bản vẽ có dầm, cột, vách rộng hơn 500 mm thì gỡ bóc, tạo lại rồi xuất lại Excel.\n- Người dùng Claude Desktop cần tải lại tệp skill qsplus-thep-san."
 }
