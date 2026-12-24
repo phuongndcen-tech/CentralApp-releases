@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261223.3",
-    "releasedAt":  "2026-12-23",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261223.3/QsPlus-2.0.261223.3-Setup.exe",
-    "sha256":  "7bf662356b605a011f01c3d20db82c20d94c78170e11af307c504bcf303e402f",
-    "releaseNotes":  "- Bảng Thép Sàn: \"Hiện trên CAD\" chỉ còn vẽ nét thanh, bỏ chữ tạm đè lên bản vẽ (đường kính, bước, chiều dài xem ở bảng và Preview).\n- Thẻ \"Giới hạn\" dùng được ở cửa sổ hẹp hoặc thấp; thẻ \"Lọc\" cuộn được khi bảng thấp.\n- Cửa sổ mặc định giữ nút lệnh và ô Layer trên một hàng; cửa sổ rộng thì hiện trọn tên layer.\n- Nút \"Lọc\" và \"Giới hạn\" sáng khi đang có tác dụng; bàn phím đi được thẳng vào thẻ đang mở, Esc đóng đúng thẻ.\n- Cửa sổ hẹp không còn cắt \"Chọn kết quả\", \"Hoàn tác\" và các nút ở chân bảng.\n- Dòng \"Không có cảnh báo Lk sau khi bóc.\" không còn tô màu cam."
+    "version":  "2.0.261224",
+    "releasedAt":  "2026-12-24",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224/QsPlus-2.0.261224-Setup.exe",
+    "sha256":  "198b5772b2a0fa4c8ed7045985ccf263ded56a72494a94c031656e6e9384c079",
+    "releaseNotes":  "- Bảng Hoàn Thiện (LF): giao diện mới, hình và bảng nằm cạnh nhau. Nhãn đã bóc hiện ngay trong bảng: đổi mã, H, Lo rồi bấm Cập nhật (một lần UNDO là hoàn tác); sửa được nhiều dòng một lúc.\n- Bảng Hoàn Thiện: thêm chế độ \"Cùng 1 layer (+Lo)\"; sau khi tạo hoặc cập nhật nhãn, bảng đọc lại nhanh hơn.\n- Thép sàn: Lk lấy theo cấu kiện mà đầu thanh dừng lại (dầm, cột, móng ghi Ne; lỗ mở, mép sàn ghi Ho; giữa sàn ghi Tu). Bỏ móc Mo; nhãn Mo cũ vẫn đọc và xuất được.\n- Thép tăng cường, \"Giới hạn\": cắt thanh tại đường bao của layer đã chọn; dầm, cột, móng chỉ cắt ở hai đầu thanh; học được cấu kiện từ Block và Xref.\n- Bảng Thép Sàn (LR): đọc lại và tích nhiều dòng nhanh hơn; thêm cảnh báo khi chưa nhận được gối.\n- Palette, tab Thép sàn: chọn Liên kết bằng ba nút Ne-Ne, Ne-Tu, Tu-Tu; liên kết khác thêm từ BartypeSlab trong Excel bằng nút +."
 }
