@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261224",
+    "version":  "2.0.261224.2",
     "releasedAt":  "2026-12-24",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224/QsPlus-2.0.261224-Setup.exe",
-    "sha256":  "198b5772b2a0fa4c8ed7045985ccf263ded56a72494a94c031656e6e9384c079",
-    "releaseNotes":  "- Bảng Hoàn Thiện (LF): giao diện mới, hình và bảng nằm cạnh nhau. Nhãn đã bóc hiện ngay trong bảng: đổi mã, H, Lo rồi bấm Cập nhật (một lần UNDO là hoàn tác); sửa được nhiều dòng một lúc.\n- Bảng Hoàn Thiện: thêm chế độ \"Cùng 1 layer (+Lo)\"; sau khi tạo hoặc cập nhật nhãn, bảng đọc lại nhanh hơn.\n- Thép sàn: Lk lấy theo cấu kiện mà đầu thanh dừng lại (dầm, cột, móng ghi Ne; lỗ mở, mép sàn ghi Ho; giữa sàn ghi Tu). Bỏ móc Mo; nhãn Mo cũ vẫn đọc và xuất được.\n- Thép tăng cường, \"Giới hạn\": cắt thanh tại đường bao của layer đã chọn; dầm, cột, móng chỉ cắt ở hai đầu thanh; học được cấu kiện từ Block và Xref.\n- Bảng Thép Sàn (LR): đọc lại và tích nhiều dòng nhanh hơn; thêm cảnh báo khi chưa nhận được gối.\n- Palette, tab Thép sàn: chọn Liên kết bằng ba nút Ne-Ne, Ne-Tu, Tu-Tu; liên kết khác thêm từ BartypeSlab trong Excel bằng nút +."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261224.2/QsPlus-2.0.261224.2-Setup.exe",
+    "sha256":  "54356567ab8fd12ff0a0927d00ee382edef1719c823279d475254195ced05bac",
+    "releaseNotes":  "- Bảng Thép Sàn (LR): sửa lỗi Lk sai ở hai đầu thanh. Mỗi đầu thanh được xét riêng: đầu nằm trong hoặc đúng mép dầm, cột, vách, móng ghi Ne; đầu dừng giữa sàn ghi Tu; đầu ở lỗ mở hoặc mép sàn ghi Ho.\n- Cấu kiện nhận theo hình dạng (đài móng, cột, dầm vẽ trên layer đánh số) nay cũng cho ra Lk; trước đây nhiều thanh loại này bị giữ mặc định Ne-Ne.\n- Dầm biên vẽ trùng mép sàn nay ghi Ne, không ghi Ho.\n- Nhận đúng hơn đài móng trên cọc và dầm có nét mép bị dầm khác cắt ngang.\n- Cảnh báo \"Kiểm tra cấu kiện\" chỉ còn hiện khi bản vẽ đọc chưa đủ hoặc vùng chọn không có cấu kiện nào.\n- Nhãn đã tạo từ bản trước không tự đổi: thanh nào sai Lk thì gỡ bóc rồi tạo lại, hoặc sửa bằng RQ."
 }
