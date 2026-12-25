@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261225.3",
+    "version":  "2.0.261225.4",
     "releasedAt":  "2026-12-25",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225.3/QsPlus-2.0.261225.3-Setup.exe",
-    "sha256":  "92d1d52e14ffb6edabdfc2eaaa8d241d991c6f25133ffabb4c4c6301360a71d7",
-    "releaseNotes":  "- Sửa lỗi đọc Excel 0x800A03EC ở cửa sổ Xuất Excel, gặp khi đã xóa các dòng của một tầng trong sheet. Bảng nay vẫn đọc được các tầng còn lại, và tầng đã xóa xuất lại được bình thường.\n- Khi Excel từ chối đọc trong chốc lát, QsPlus tự thử lại. Nếu vẫn lỗi, thông báo ghi rõ bước và sheet đang đọc.\n- Palette và cửa sổ Xuất Excel tự chuyển tab theo việc đang làm: đổi layer hiện hành giữa 0AL, 0RS và 0LB, hoặc bóc xong bằng các lệnh như EW, SS, ZZ thì tab Hoàn thiện, Thép sàn hoặc Dầm mở theo. Tab bạn tự chọn được giữ nguyên cho tới lần đổi nhóm layer hoặc lệnh bóc tiếp theo.\n- Gõ VC, VV hoặc CD thì cửa sổ Xuất Excel mở đúng loại của lệnh đó, kể cả khi layer hiện hành thuộc nhóm khác."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225.4/QsPlus-2.0.261225.4-Setup.exe",
+    "sha256":  "8f73c506d049719e5886c9d4b1bd0448a870bac66b0dc78f933ffe8d68a8a9b7",
+    "releaseNotes":  "- Workbook có hai sheet cùng chức năng, ví dụ 01-HOÀN THIỆN và Tinhtoan, không còn bị dừng với lỗi \"Trùng chức năng sheet\". QsPlus tự dùng sheet đã có khối lượng.\n- Nếu cả hai sheet đều trống hoặc đều có khối lượng, bấm \"Chọn sheet đích\" ở chân cửa sổ Xuất Excel (LP). QsPlus nhớ lựa chọn cho file đó. Đổi sheet không chuyển khối lượng đã xuất.\n- Khi chưa so được với Excel, cửa sổ ghi \"chưa đối chiếu Excel\" kèm lý do, không còn hiện \"0 cần cập nhật\"."
 }
