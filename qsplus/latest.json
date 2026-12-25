@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261225.4",
+    "version":  "2.0.261225.5",
     "releasedAt":  "2026-12-25",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225.4/QsPlus-2.0.261225.4-Setup.exe",
-    "sha256":  "8f73c506d049719e5886c9d4b1bd0448a870bac66b0dc78f933ffe8d68a8a9b7",
-    "releaseNotes":  "- Workbook có hai sheet cùng chức năng, ví dụ 01-HOÀN THIỆN và Tinhtoan, không còn bị dừng với lỗi \"Trùng chức năng sheet\". QsPlus tự dùng sheet đã có khối lượng.\n- Nếu cả hai sheet đều trống hoặc đều có khối lượng, bấm \"Chọn sheet đích\" ở chân cửa sổ Xuất Excel (LP). QsPlus nhớ lựa chọn cho file đó. Đổi sheet không chuyển khối lượng đã xuất.\n- Khi chưa so được với Excel, cửa sổ ghi \"chưa đối chiếu Excel\" kèm lý do, không còn hiện \"0 cần cập nhật\"."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225.5/QsPlus-2.0.261225.5-Setup.exe",
+    "sha256":  "adfa018d05ad773975a8482c2a4b9274251ce652fb8fd40b68cbc119dd76007c",
+    "releaseNotes":  "- Trợ lý AI gọn trong một bảng: bỏ cửa sổ nổi 3 cột, mọi việc với AI nằm trong bảng QSPLUS CHAT AI gắn được vào cạnh AutoCAD. Lệnh QSCHAT hoặc QSAI để bật, tắt.\n- Cài đặt AI (Kết nối \u0026 AI, Chi phí, Tri thức) mở ngay trong bảng chat bằng nút bánh răng hoặc lệnh QSMCP.\n- Đề xuất của AI hiện ngay trong bảng chat với nút Áp dụng và Từ chối.\n- Nút Mở bảng trong chat mở đúng Bảng Hoàn Thiện (LF), Bảng Thép Sàn (LR), Bảng Dầm (LB) hoặc cửa sổ Xuất Excel (LP). Lệnh RB nay mở Bảng Thép Sàn.\n- AI bóc thép sàn và lỗ mở đọc cả bản vẽ, trừ khi bạn chỉ rõ đối tượng hoặc phạm vi."
 }
