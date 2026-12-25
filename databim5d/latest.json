@@ -1,7 +1,7 @@
 {
-    "version":  "3.2.0",
-    "releasedAt":  "2026-12-22",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.2.0/DataBIM_5D_Setup_v3.2.0.exe",
-    "sha256":  "df68549d99288bfe579f0a8a015fc0a823ae15bd28e51f59ff837af0f99d8778",
-    "releaseNotes":  "Bản đồng bộ: chạy bộ cài này trên mọi máy, không cần gỡ bản cũ trước.\n\n- Máy đã cài cho mọi người dùng: cập nhật đúng bản đó (cần quyền quản trị). Nếu máy lỡ có thêm một bản cài riêng cho tài khoản, bộ cài tự gỡ bản thừa đó.\n- Máy chỉ cài cho tài khoản này: cập nhật tại chỗ, không cần quyền quản trị.\n- Máy chưa cài: mặc định cài cho tài khoản đang dùng, không cần quyền quản trị.\n\nDự án, license và cấu hình được giữ nguyên. Nếu bộ cài báo DataBIM 5D đang mở, hãy đóng ứng dụng rồi chạy lại."
+    "version":  "3.2.1",
+    "releasedAt":  "2026-12-25",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-v3.2.1/DataBIM_5D_Setup_v3.2.1.exe",
+    "sha256":  "7300c1f3a97d0ee2e9fcece313cb2883d8b03afa50674d5a5f0850cb67bac881",
+    "releaseNotes":  "Sửa lỗi nạp THKL và BOQ sang Excel khi chuyển dự án sang máy mới.\n\n- Dự án mở từ file .databim cũ hoặc chép từ máy khác: chỉ cần mở trong DataBIM 5D, Excel nạp được THKL ngay. Excel không còn báo \"Mở Tổng hợp THKL và lưu lại dự án\" khi bảng đã hiển thị đầy đủ.\n- Bấm Lưu khi bảng THKL chưa tính xong không còn làm mất dữ liệu THKL đã lưu cho Excel.\n- Dự án mới chưa từng lưu: bấm Lưu (Ctrl+S) một lần trong DataBIM 5D, rồi chọn Kiểm tra lại trong Excel.\n\nKhông cần cập nhật add-in DataBIM-5D Excel. Dự án, license và cấu hình được giữ nguyên."
 }
