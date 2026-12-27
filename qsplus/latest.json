@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261225.5",
-    "releasedAt":  "2026-12-25",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261225.5/QsPlus-2.0.261225.5-Setup.exe",
-    "sha256":  "adfa018d05ad773975a8482c2a4b9274251ce652fb8fd40b68cbc119dd76007c",
-    "releaseNotes":  "- Trợ lý AI gọn trong một bảng: bỏ cửa sổ nổi 3 cột, mọi việc với AI nằm trong bảng QSPLUS CHAT AI gắn được vào cạnh AutoCAD. Lệnh QSCHAT hoặc QSAI để bật, tắt.\n- Cài đặt AI (Kết nối \u0026 AI, Chi phí, Tri thức) mở ngay trong bảng chat bằng nút bánh răng hoặc lệnh QSMCP.\n- Đề xuất của AI hiện ngay trong bảng chat với nút Áp dụng và Từ chối.\n- Nút Mở bảng trong chat mở đúng Bảng Hoàn Thiện (LF), Bảng Thép Sàn (LR), Bảng Dầm (LB) hoặc cửa sổ Xuất Excel (LP). Lệnh RB nay mở Bảng Thép Sàn.\n- AI bóc thép sàn và lỗ mở đọc cả bản vẽ, trừ khi bạn chỉ rõ đối tượng hoặc phạm vi."
+    "version":  "2.0.261227.3",
+    "releasedAt":  "2026-12-27",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261227.3/QsPlus-2.0.261227.3-Setup.exe",
+    "sha256":  "fc0123eef585aba63d5d3a7a8c52e144aa37f7dfecdc3bd0f1ef01504d78fc4b",
+    "releaseNotes":  "- Bảng Thép Sàn có tab mới \"Thép phân bố\" (lệnh TPB, CKS, LVC): quét một lần quanh mặt bằng sàn, tự nhận đường bao, vách, cột, dầm, lỗ mở; rải thép chạy suốt, gia cường gối và chân kê; xem trước rồi mới tạo nhãn 0RS. Tính năng mới, nên đối chiếu số thanh và Lk trong bảng trước khi xuất.\n- Trên hình xem trước, đổi từng vật cản sang \"Cắt\" hoặc \"Băng qua\", đổi riêng được từng nhịp dầm.\n- Palette có bảng quản lý layer gắn liền (nút \"Layer ▸\"): chọn nhiều layer để bật tắt, đóng băng, khóa, cô lập, đổi màu, xóa; mỗi thao tác hoàn tác bằng một lần UNDO.\n- Bật tắt, đóng băng, khóa layer ngay trên thanh layer của các bảng, đồng bộ hai chiều với AutoCAD.\n- Sửa lỗi: bảng nổi của QsPlus tự ẩn khi AutoCAD đang mở hộp thoại; nhãn chân kê không còn bị tính là thanh thép thật."
 }
