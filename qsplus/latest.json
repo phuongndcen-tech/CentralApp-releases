@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261228",
+    "version":  "2.0.261228.2",
     "releasedAt":  "2026-12-28",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261228/QsPlus-2.0.261228-Setup.exe",
-    "sha256":  "d6f08f2178b3c5fbf2c4508cf3a42533b85725d20aea1b69dcf86c4fd20f42d2",
-    "releaseNotes":  "- Bảng Thép Sàn: sửa chiều dài và Lk của thanh ngay trên hình, trước khi tạo thép.\n- Thép phân bố: sửa lỗi nút \"✎ Sửa Cắt / Băng qua\" mờ và không chọn được.\n- Cập nhật: nút ribbon nhấp nháy khi có bản mới, tải ngay trong cửa sổ."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261228.2/QsPlus-2.0.261228.2-Setup.exe",
+    "sha256":  "f39ec46ff7e40d123b3ce96d40c2b1a38fe7d655dcc77f0d92c918b576c56c4c",
+    "releaseNotes":  "- Bảng Hoàn Thiện (LF) đồng bộ vùng chọn giữa hình xem trước và bảng, tự cuộn đến dòng tương ứng.\n- Mở thẻ Đã loại để xem và khôi phục từng hatch hoặc toàn bộ vùng đã loại.\n- Gộp thủ công các mảnh kề nhau hoặc gom tự động theo layer và kiểu nét. Nhãn gộp tính diện tích trừ lỗ và giữ nguyên hatch gốc.\n- Gán mã, sửa chiều cao H và vị trí Lo ngay trên hình. Kiểm tra các dòng Chờ sửa trước khi bấm Cập nhật."
 }
