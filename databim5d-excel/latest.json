@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.11",
-    "releasedAt":  "2026-12-23",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.11/DataBIM5D-Setup-1.0.11.exe",
-    "sha256":  "9f42a38160177a6642cc82385978010b8470b39bb4ce668c3acbafe692459a5a",
-    "releaseNotes":  "- Bộ cài tự nhận diện Excel 32-bit hay 64-bit và tự tải đúng bản .NET 10 Desktop Runtime từ Microsoft khi máy chưa có. Bản trước dừng ở bước này với thông báo \"Unknown custom message name DownloadingLabel2\".\n- Bấm Yes khi Windows hỏi quyền quản trị để cài .NET 10. Máy đã có .NET 10 thì bộ cài bỏ qua bước tải.\n"
+    "version":  "1.0.12",
+    "releasedAt":  "2026-12-29",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.12/DataBIM5D-Setup-1.0.12.exe",
+    "sha256":  "e660d775bd3ef7dd096143cdc434d1aa4fcc2466531ddcc5fee036359d6a8fd8",
+    "releaseNotes":  "- Thống kê thép Ø không còn phụ thuộc vào phần đã ẩn, loại trừ hoặc chưa gán trong THKL Thép. Sheet thép nào có dữ liệu cũng chọn và ghi bảng Ø được. Bản trước báo lỗi ở những sheet này.\n- Phần thép chưa gán tầng vẫn hiện \"Chờ gán\" và được tính một lần. Gợi ý số tầng của hạng mục đang ẩn trong THKL Thép giờ duyệt được ngay từ cửa sổ Thống kê thép Ø.\n- \"Chọn tất cả sheet khả dụng\" giờ gồm cả các sheet đang ẩn khỏi THKL Thép. Hãy bỏ chọn sheet không cần trước khi ghi.\n- Chấm đỏ trên nút Thống kê thép Ø không còn báo nhầm các sheet đã loại khỏi THKL Thép.\n- Số liệu và thiết lập của THKL Thép giữ nguyên.\n"
 }
