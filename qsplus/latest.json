@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261227.3",
-    "releasedAt":  "2026-12-27",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261227.3/QsPlus-2.0.261227.3-Setup.exe",
-    "sha256":  "fc0123eef585aba63d5d3a7a8c52e144aa37f7dfecdc3bd0f1ef01504d78fc4b",
-    "releaseNotes":  "- Bảng Thép Sàn có tab mới \"Thép phân bố\" (lệnh TPB, CKS, LVC): quét một lần quanh mặt bằng sàn, tự nhận đường bao, vách, cột, dầm, lỗ mở; rải thép chạy suốt, gia cường gối và chân kê; xem trước rồi mới tạo nhãn 0RS. Tính năng mới, nên đối chiếu số thanh và Lk trong bảng trước khi xuất.\n- Trên hình xem trước, đổi từng vật cản sang \"Cắt\" hoặc \"Băng qua\", đổi riêng được từng nhịp dầm.\n- Palette có bảng quản lý layer gắn liền (nút \"Layer ▸\"): chọn nhiều layer để bật tắt, đóng băng, khóa, cô lập, đổi màu, xóa; mỗi thao tác hoàn tác bằng một lần UNDO.\n- Bật tắt, đóng băng, khóa layer ngay trên thanh layer của các bảng, đồng bộ hai chiều với AutoCAD.\n- Sửa lỗi: bảng nổi của QsPlus tự ẩn khi AutoCAD đang mở hộp thoại; nhãn chân kê không còn bị tính là thanh thép thật."
+    "version":  "2.0.261228",
+    "releasedAt":  "2026-12-28",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261228/QsPlus-2.0.261228-Setup.exe",
+    "sha256":  "d6f08f2178b3c5fbf2c4508cf3a42533b85725d20aea1b69dcf86c4fd20f42d2",
+    "releaseNotes":  "- Bảng Thép Sàn: sửa chiều dài và Lk của thanh ngay trên hình, trước khi tạo thép.\n- Thép phân bố: sửa lỗi nút \"✎ Sửa Cắt / Băng qua\" mờ và không chọn được.\n- Cập nhật: nút ribbon nhấp nháy khi có bản mới, tải ngay trong cửa sổ."
 }
