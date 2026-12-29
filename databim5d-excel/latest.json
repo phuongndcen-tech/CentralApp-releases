@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.14",
+    "version":  "1.0.15",
     "releasedAt":  "2026-12-29",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.14/DataBIM5D-Setup-1.0.14.exe",
-    "sha256":  "df4922aba8489e7d2c7a88d598e04fa939ab40ff73d525a88324990d8aa3b279",
-    "releaseNotes":  "- Sửa lỗi gõ tên đầu mục trong THKL Thép làm ký tự lọt sang ô Excel. Cách xử lý phím mới cũng áp dụng cho cửa sổ tổng hợp, rà soát thép và Trợ lý AI nổi.\n- Khi thêm đầu mục, danh sách tự cuộn đến dòng mới và chọn sẵn tên để gõ thay. Nhấn Enter để xác nhận tên đầu mục, tên tầng hoặc nhãn nhóm cột.\n- Ribbon báo khi có phiên bản mới. Cửa sổ cập nhật hiển thị tiến trình tải, kiểm tra tệp và cho phép hủy hoặc thử lại."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.15/DataBIM5D-Setup-1.0.15.exe",
+    "sha256":  "35ce2bc1129ad9d434dec4edc568f269d4e37f832ac30dcf62157f1ce4e9048b",
+    "releaseNotes":  "- Sửa lỗi danh sách tầng bị thu hẹp trong Cài đặt THKL Thép. Chế độ Cơ bản hiển thị thứ tự tầng và quy tắc tầng điển hình. Chế độ Nâng cao hiển thị nhóm cột và ma trận.\n- Cho phép thêm tầng còn thiếu ngay từ danh sách tầng và báo khi ma trận có ô thiếu hoặc trùng.\n- Tab Nguồn dữ liệu hiển thị việc cần xử lý theo từng sheet, cho phép mở hoặc ẩn phần sửa cột thủ công.\n- Tab Đầu mục khôi phục các nút chọn vùng, gán tầng hàng loạt, duyệt đề xuất và menu gộp hoặc xóa đầu mục. Bật Nâng cao để tách vùng và gán khoảng dòng thủ công.\n"
 }
