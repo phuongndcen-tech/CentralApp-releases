@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.13",
+    "version":  "1.0.14",
     "releasedAt":  "2026-12-29",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.13/DataBIM5D-Setup-1.0.13.exe",
-    "sha256":  "a8a1e43b8832b9998b7b1d3364d625cf54c7508847ab25b06b9be25a3028047d",
-    "releaseNotes":  "## DataBIM-5D 1.0.13\n\n- Sửa lỗi bàn phím trong các cửa sổ modeless của Excel.\n- Loại cảnh báo giả khi vùng dữ liệu đã được khôi phục đúng anchor.\n- Đơn giản hóa màn hình Tổng hợp khối lượng thép và ba tab Cài đặt.\n- Thêm hành động nhanh cho sheet chưa gán đầu mục và tầng mới.\n- Cải thiện cửa sổ Thống kê thép theo đường kính với bộ lọc, toggle ma trận và nút ghi động.\n- Đã kiểm thử 816 Core tests và 216 Excel Add-in tests.\n\nBản cài chưa ký số.\r\n"
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.14/DataBIM5D-Setup-1.0.14.exe",
+    "sha256":  "df4922aba8489e7d2c7a88d598e04fa939ab40ff73d525a88324990d8aa3b279",
+    "releaseNotes":  "- Sửa lỗi gõ tên đầu mục trong THKL Thép làm ký tự lọt sang ô Excel. Cách xử lý phím mới cũng áp dụng cho cửa sổ tổng hợp, rà soát thép và Trợ lý AI nổi.\n- Khi thêm đầu mục, danh sách tự cuộn đến dòng mới và chọn sẵn tên để gõ thay. Nhấn Enter để xác nhận tên đầu mục, tên tầng hoặc nhãn nhóm cột.\n- Ribbon báo khi có phiên bản mới. Cửa sổ cập nhật hiển thị tiến trình tải, kiểm tra tệp và cho phép hủy hoặc thử lại."
 }
