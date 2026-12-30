@@ -1,7 +1,7 @@
 {
-    "version":  "1.0.15",
-    "releasedAt":  "2026-12-29",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.15/DataBIM5D-Setup-1.0.15.exe",
-    "sha256":  "35ce2bc1129ad9d434dec4edc568f269d4e37f832ac30dcf62157f1ce4e9048b",
-    "releaseNotes":  "- Sửa lỗi danh sách tầng bị thu hẹp trong Cài đặt THKL Thép. Chế độ Cơ bản hiển thị thứ tự tầng và quy tắc tầng điển hình. Chế độ Nâng cao hiển thị nhóm cột và ma trận.\n- Cho phép thêm tầng còn thiếu ngay từ danh sách tầng và báo khi ma trận có ô thiếu hoặc trùng.\n- Tab Nguồn dữ liệu hiển thị việc cần xử lý theo từng sheet, cho phép mở hoặc ẩn phần sửa cột thủ công.\n- Tab Đầu mục khôi phục các nút chọn vùng, gán tầng hàng loạt, duyệt đề xuất và menu gộp hoặc xóa đầu mục. Bật Nâng cao để tách vùng và gán khoảng dòng thủ công.\n"
+    "version":  "1.0.16",
+    "releasedAt":  "2026-12-30",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/databim5d-excel-v1.0.16/DataBIM5D-Setup-1.0.16.exe",
+    "sha256":  "905128734cda6dd3c161b4d643e93364d9f9ab38585dbf4b1f3e0b67ca91eeef",
+    "releaseNotes":  "- Nút Cập Nhật trên Ribbon có biểu tượng đám mây lớn và nhấp nháy màu hổ phách khi có phiên bản mới. Di chuột lên nút để xem số phiên bản.\r\n- Từ bản 1.0.16, khi cập nhật tự động trong Excel, nhấn OK sau khi cài xong để mở lại các tệp đã lưu. Chọn Hủy nếu muốn mở Excel sau. Lần nâng cấp từ bản cũ lên 1.0.16 vẫn cần mở lại Excel thủ công.\r\n- Dò ô liên kết theo hai chiều bằng cách nhấp đúp hoặc nhấn Ctrl+Q. Các ô liên quan được đánh dấu màu hổ phách.\r\n"
 }
