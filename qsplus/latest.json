@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261230",
+    "version":  "2.0.261230.2",
     "releasedAt":  "2026-12-30",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261230/QsPlus-2.0.261230-Setup.exe",
-    "sha256":  "72feaefa2e2ae0c2938dc3f115cdb09d329c3242e4ca84c1d732c6e0f8a21a25",
-    "releaseNotes":  "- QsPlus 2.0 tự cập nhật Field và thống kê khi chỉnh hình trong Properties (Ctrl+1), kể cả hatch và polyline trên layer thiết kế.\r\n- Nhãn Hoàn thiện, Thép sàn và Dầm có dấu ✎ khi nhập tay. Số hợp lệ vẫn được tính và đồng bộ Excel.\r\n- Gõ FL hoặc nhấp phải vào dòng trên Palette để nối lại liên kết hình mà vẫn giữ STT và Handle. Sau khi nối lại, đối chiếu bằng DX và đồng bộ lại Excel.\r\n- Tab Thép sàn hiển thị số thanh và khối lượng thân thanh ước tính, chưa gồm neo và nối. Các tab hiển thị số nhãn nhập tay và số lỗi."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261230.2/QsPlus-2.0.261230.2-Setup.exe",
+    "sha256":  "b51c1192528614619c904988b60996d8a6d2beb0b4af90ef20b9524af3ab5a82",
+    "releaseNotes":  "## QsPlus 2.0\n\n- Sửa lỗi BB và GG cộng sai diện tích hoặc chiều dài âm. Bảng ưu tiên số trên nhãn 0AL và chỉ tính một lần khi chọn cả hình và nhãn liên kết.\n- FL giữ dấu của diện tích và chiều dài riêng biệt khi nối lại hình.\n- Trên Palette Hoàn thiện, nút **BB Xuất layer** thay vị trí VX. Gõ VX để tiếp tục dùng chức năng xuất nhanh vào ô Excel.\n- Khi tạo layer, QsPlus 2.0 điền sẵn tên hạng mục đang dùng nếu cùng nhóm, gợi ý tối đa 5 tên khi gõ không dấu và cảnh báo trùng tên.\n- BB cho chọn Layer (mặc định) hoặc Màu. GG vào thẳng chế độ Màu. Script cũ dùng BB cần thêm một dòng trống, Layer hoặc Mau sau bước chọn đối tượng.\n\nChạy lại BB hoặc GG để lập bảng mới. Nếu đã thay cả hai Field bằng số nhập tay, chọn riêng nhãn để lấy số đó."
 }
