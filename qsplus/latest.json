@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261228.3",
-    "releasedAt":  "2026-12-28",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261228.3/QsPlus-2.0.261228.3-Setup.exe",
-    "sha256":  "1169120f9ccf23b966bc716b0eb016b4439897b583f881ba3f8c9140103cb7ba",
-    "releaseNotes":  "- Palette QsPlus 2.0 và cánh Quản lý Layer tự động cân đối bề rộng hai cột khi kéo thu hẹp hoặc nới rộng, không còn bị tràn hay cắt mép phải.\n- Cải thiện bố cục co giãn bên trong cánh Quản lý Layer (tiêu đề, bộ lọc Lọc TT, tiêu đề nhánh bộ môn, thanh thao tác hàng loạt) và thanh tổng kết tab Hoàn thiện khi cửa sổ hẹp.\n- Rút gọn vùng nút thao tác trên dòng layer QsPlus khi không di chuột để hiển thị tên layer đầy đủ hơn."
+    "version":  "2.0.261230",
+    "releasedAt":  "2026-12-30",
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261230/QsPlus-2.0.261230-Setup.exe",
+    "sha256":  "72feaefa2e2ae0c2938dc3f115cdb09d329c3242e4ca84c1d732c6e0f8a21a25",
+    "releaseNotes":  "- QsPlus 2.0 tự cập nhật Field và thống kê khi chỉnh hình trong Properties (Ctrl+1), kể cả hatch và polyline trên layer thiết kế.\r\n- Nhãn Hoàn thiện, Thép sàn và Dầm có dấu ✎ khi nhập tay. Số hợp lệ vẫn được tính và đồng bộ Excel.\r\n- Gõ FL hoặc nhấp phải vào dòng trên Palette để nối lại liên kết hình mà vẫn giữ STT và Handle. Sau khi nối lại, đối chiếu bằng DX và đồng bộ lại Excel.\r\n- Tab Thép sàn hiển thị số thanh và khối lượng thân thanh ước tính, chưa gồm neo và nối. Các tab hiển thị số nhãn nhập tay và số lỗi."
 }
