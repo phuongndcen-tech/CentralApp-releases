@@ -1,7 +1,7 @@
 {
-    "version":  "2.0.261230.2",
+    "version":  "2.0.261230.3",
     "releasedAt":  "2026-12-30",
-    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261230.2/QsPlus-2.0.261230.2-Setup.exe",
-    "sha256":  "b51c1192528614619c904988b60996d8a6d2beb0b4af90ef20b9524af3ab5a82",
-    "releaseNotes":  "## QsPlus 2.0\n\n- Sửa lỗi BB và GG cộng sai diện tích hoặc chiều dài âm. Bảng ưu tiên số trên nhãn 0AL và chỉ tính một lần khi chọn cả hình và nhãn liên kết.\n- FL giữ dấu của diện tích và chiều dài riêng biệt khi nối lại hình.\n- Trên Palette Hoàn thiện, nút **BB Xuất layer** thay vị trí VX. Gõ VX để tiếp tục dùng chức năng xuất nhanh vào ô Excel.\n- Khi tạo layer, QsPlus 2.0 điền sẵn tên hạng mục đang dùng nếu cùng nhóm, gợi ý tối đa 5 tên khi gõ không dấu và cảnh báo trùng tên.\n- BB cho chọn Layer (mặc định) hoặc Màu. GG vào thẳng chế độ Màu. Script cũ dùng BB cần thêm một dòng trống, Layer hoặc Mau sau bước chọn đối tượng.\n\nChạy lại BB hoặc GG để lập bảng mới. Nếu đã thay cả hai Field bằng số nhập tay, chọn riêng nhãn để lấy số đó."
+    "downloadUrl":  "https://github.com/phuongndcen-tech/CentralApp-releases/releases/download/qsplus-v2.0.261230.3/QsPlus-2.0.261230.3-Setup.exe",
+    "sha256":  "02ca42d37571a090d3e3e1bdc44ca23542d522156ee834a0f31c60a2ac8427f9",
+    "releaseNotes":  "## QsPlus 2.0\n\n- Sửa lỗi nút **Cập nhật** trên tab Ribbon **QsPlus 2.0** không đổi sang **Có bản mới** và không nhấp nháy khi phát hiện bản phát hành mới.\n- Bổ sung hiệu ứng nhấp nháy rõ hơn (icon cảnh báo cam kết hợp highlight nút) và tự khôi phục khi AutoCAD nạp muộn hoặc đổi tab/workspace.\n- Dừng nhấp nháy ngay khi bấm xem bản cập nhật và giữ chấm cam tĩnh nếu chọn đóng để cài sau."
 }
